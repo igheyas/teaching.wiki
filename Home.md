@@ -35,3 +35,5 @@ Welcome to the teaching wiki!
 [How would you evaluate whether your module design is successful?](https://github.com/igheyas/teaching/wiki/How-would-you-evaluate-whether-your-module-design-is-successful%3F)
 
 [“How would you adapt this session for students with weaker mathematical backgrounds?](https://github.com/igheyas/teaching/wiki/%E2%80%9CHow-would-you-adapt-this-session-for-students-with-weaker-mathematical-backgrounds%3F)
+
+[How to start a new Module]()
