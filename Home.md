@@ -19,3 +19,5 @@ Welcome to the teaching wiki!
 [“What would you do if pass rates were high but attainment gaps remained?”](https://github.com/igheyas/teaching/wiki/%E2%80%9CWhat-would-you-do-if-pass-rates-were-high-but-attainment-gaps-remained%3F%E2%80%9D)
 
 [How would you balance academic rigour with widening participation in an online postgraduate programme?](https://github.com/igheyas/teaching/wiki/How-would-you-balance-academic-rigour-with-widening-participation-in-an-online-postgraduate-programme%3F)
+
+[“How would you support high-performing students in an asynchronous module?”]()
