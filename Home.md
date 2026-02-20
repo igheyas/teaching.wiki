@@ -15,3 +15,5 @@ Welcome to the teaching wiki!
 [“Why should we appoint you over other candidates?”](https://github.com/igheyas/teaching/wiki/%E2%80%9CWhy-should-we-appoint-you-over-other-candidates%3F%E2%80%9D)
 
 [Would you like help preparing 2–3 strong questions to ask them?](https://github.com/igheyas/teaching/wiki/Would-you-like-help-preparing-2%E2%80%933-strong-questions-to-ask-them%3F)
+
+[“What would you do if pass rates were high but attainment gaps remained?”]()
