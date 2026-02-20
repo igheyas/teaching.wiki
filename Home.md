@@ -47,4 +47,4 @@ Welcome to the teaching wiki!
 [Handling difficult teaching Session] (https://github.com/igheyas/teaching/wiki/Handling-Difficult-Teaching-Session)
 
 
-[Knowledge of quality assurance and enhancement, as well as academic standards requirements and experience of working to these expectations. ]()
+[Knowledge of quality assurance and enhancement, as well as academic standards requirements and experience of working to these expectations. ](https://github.com/igheyas/teaching/wiki/Knowledge-of-quality-assurance-and-enhancement,-as-well-as-academic-standards-requirements-and-experience-of-working-to-these-expectations.)
