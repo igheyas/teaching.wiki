@@ -28,4 +28,4 @@ Welcome to the teaching wiki!
 
 [“How would you manage a situation where a Module Tutor consistently marks more generously than others?”](https://github.com/igheyas/teaching/wiki/%E2%80%9CHow-would-you-manage-a-situation-where-a-Module-Tutor-consistently-marks-more-generously-than-others%3F%E2%80%9D)
 
-[“How would you handle a situation where an External Examiner criticises your assessment design?]()
+[“How would you handle a situation where an External Examiner criticises your assessment design?](https://github.com/igheyas/teaching/wiki/%E2%80%9CHow-would-you-handle-a-situation-where-an-External-Examiner-criticises-your-assessment-design%3F)
