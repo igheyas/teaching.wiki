@@ -44,4 +44,6 @@ Welcome to the teaching wiki!
 
 [Tutor/Junior Colleague Mentoring](https://github.com/igheyas/teaching/wiki/Tutor-or-Junior-Colleague-Mentoring)
 
+[Handling difficult teaching Session}()
+
 [Knowledge of quality assurance and enhancement, as well as academic standards requirements and experience of working to these expectations. ]()
