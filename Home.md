@@ -36,4 +36,4 @@ Welcome to the teaching wiki!
 
 [“How would you adapt this session for students with weaker mathematical backgrounds?](https://github.com/igheyas/teaching/wiki/%E2%80%9CHow-would-you-adapt-this-session-for-students-with-weaker-mathematical-backgrounds%3F)
 
-[How to start a new Module]()
+[How to start a new Module](https://github.com/igheyas/teaching/wiki/How-to-start-a-new-module)
