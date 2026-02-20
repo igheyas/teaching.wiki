@@ -6,4 +6,4 @@ Welcome to the teaching wiki!
 [Quality Assurance Questions](https://github.com/igheyas/teaching/wiki/Quality-Assurance-quesyions)
 
 
-[“What do you see as the biggest challenge in delivering postgraduate online data science education?”]()
+[“What do you see as the biggest challenge in delivering postgraduate online data science education?”](https://github.com/igheyas/teaching/wiki/What-do-you-see-as-the-biggest-challenge-in-delivering-postgraduate-online-data-science-education)
