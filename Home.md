@@ -48,3 +48,5 @@ Welcome to the teaching wiki!
 
 
 [Knowledge of quality assurance and enhancement, as well as academic standards requirements and experience of working to these expectations. ](https://github.com/igheyas/teaching/wiki/Knowledge-of-quality-assurance-and-enhancement,-as-well-as-academic-standards-requirements-and-experience-of-working-to-these-expectations.)
+
+[Quality Assurance Vs Quality Assessment](https://github.com/igheyas/teaching/wiki/_new)
