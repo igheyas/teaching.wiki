@@ -1,4 +1,4 @@
-[QAA]()
+[QAA](https://github.com/igheyas/teaching/wiki/QAA)
 
 
 <img width="1724" height="1258" alt="image" src="https://github.com/user-attachments/assets/1d2d66b5-603d-4f77-925b-c7533faeb25d" />
