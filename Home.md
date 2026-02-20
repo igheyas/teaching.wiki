@@ -11,3 +11,5 @@ Welcome to the teaching wiki!
 [“How would you manage your workload effectively in a 0.3 FTE role?”](https://github.com/igheyas/teaching/wiki/%E2%80%9CHow-would-you-manage-your-workload-effectively-in-a-0.3-FTE-role%3F%E2%80%9D)
 
 [Forum](https://github.com/igheyas/teaching/wiki/forum)
+
+[“Why should we appoint you over other candidates?”](https://github.com/igheyas/teaching/wiki/%E2%80%9CWhy-should-we-appoint-you-over-other-candidates%3F%E2%80%9D)
