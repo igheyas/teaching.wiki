@@ -30,4 +30,6 @@ Welcome to the teaching wiki!
 
 [“How would you handle a situation where an External Examiner criticises your assessment design?](https://github.com/igheyas/teaching/wiki/%E2%80%9CHow-would-you-handle-a-situation-where-an-External-Examiner-criticises-your-assessment-design%3F)
 
-[What would you do if module feedback was negative?]()
+[What would you do if module feedback was negative?](https://github.com/igheyas/teaching/wiki/What-would-you-do-if-module-feedback-was-negative%3F)
+
+[How would you evaluate whether your module design is successful?]()
