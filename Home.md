@@ -32,4 +32,6 @@ Welcome to the teaching wiki!
 
 [What would you do if module feedback was negative?](https://github.com/igheyas/teaching/wiki/What-would-you-do-if-module-feedback-was-negative%3F)
 
-[How would you evaluate whether your module design is successful?]()
+[How would you evaluate whether your module design is successful?](https://github.com/igheyas/teaching/wiki/How-would-you-evaluate-whether-your-module-design-is-successful%3F)
+
+[“How would you adapt this session for students with weaker mathematical backgrounds?]()
