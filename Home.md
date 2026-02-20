@@ -13,3 +13,5 @@ Welcome to the teaching wiki!
 [Forum](https://github.com/igheyas/teaching/wiki/forum)
 
 [“Why should we appoint you over other candidates?”](https://github.com/igheyas/teaching/wiki/%E2%80%9CWhy-should-we-appoint-you-over-other-candidates%3F%E2%80%9D)
+
+[Would you like help preparing 2–3 strong questions to ask them?]()
