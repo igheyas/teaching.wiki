@@ -17,3 +17,5 @@ Welcome to the teaching wiki!
 [Would you like help preparing 2–3 strong questions to ask them?](https://github.com/igheyas/teaching/wiki/Would-you-like-help-preparing-2%E2%80%933-strong-questions-to-ask-them%3F)
 
 [“What would you do if pass rates were high but attainment gaps remained?”](https://github.com/igheyas/teaching/wiki/%E2%80%9CWhat-would-you-do-if-pass-rates-were-high-but-attainment-gaps-remained%3F%E2%80%9D)
+
+[How would you balance academic rigour with widening participation in an online postgraduate programme?]()
