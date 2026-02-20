@@ -50,3 +50,5 @@ Welcome to the teaching wiki!
 [Knowledge of quality assurance and enhancement, as well as academic standards requirements and experience of working to these expectations. ](https://github.com/igheyas/teaching/wiki/Knowledge-of-quality-assurance-and-enhancement,-as-well-as-academic-standards-requirements-and-experience-of-working-to-these-expectations.)
 
 [Quality Assurance Vs Quality Assessment](https://github.com/igheyas/teaching/wiki/Quality-Assurance-vs-Quality-Enhancement)
+
+[Experience of designing modules in alignment with subject benchmarks, university priority themes and expectations, and external partner requirements, e.g. employers and accrediting bodies. ](https://github.com/igheyas/teaching/wiki/Experience-of-designing-modules-in-alignment-with-subject-benchmarks,-university-priority-themes-and-expectations,-and-external-partner-requirements,-e.g.-employers-and-accrediting-bodies.-*)
