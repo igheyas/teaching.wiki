@@ -102,3 +102,5 @@ partner requirements, e.g. employers and accrediting bodies. ](https://github.co
 [UG's Moderation, Subject Assessment Panels (SAPs) and Progression & Award Boards](https://github.com/igheyas/teaching/wiki/UG's-Moderation,-Subject-Assessment-Panels-(SAPs)-and-Progression-&-Award-Boards-(PABs))
 
 [Student support and academic regulations (fairness, wellbeing, continuation)]()
+
+[Equality, diversity, Inclusion policy](https://github.com/igheyas/teaching/wiki/Equality,-diversity,-inclusion-and-inclusive-policy)
