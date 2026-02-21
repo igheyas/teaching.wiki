@@ -60,4 +60,4 @@ Welcome to the teaching wiki!
 [Experience in design and/or delivery of fully online education.](https://github.com/igheyas/teaching/wiki/Experience-in-design-and-or-delivery-of-fully-online-education.)
 
 [Have led module or wider programme enhancement projects and 
-initiatives which have impacted positively on students. ]()
+initiatives which have impacted positively on students. ](https://github.com/igheyas/teaching/wiki/Have-led-module-or-wider-programme-enhancement-projects-and--initiatives-which-have-impacted-positively-on-students.)
