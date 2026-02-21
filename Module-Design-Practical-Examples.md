@@ -10,3 +10,11 @@ Source:
 <img width="1398" height="1072" alt="image" src="https://github.com/user-attachments/assets/ee76fb03-401f-4b45-9cd4-8ac92933e3db" />
 <img width="1378" height="1204" alt="image" src="https://github.com/user-attachments/assets/ffb29874-7863-4b63-ae40-de8886672c1f" />
 <img width="1066" height="720" alt="image" src="https://github.com/user-attachments/assets/96ff05c6-cc96-4b77-9699-548603c3e2cf" />
+
+
+Source: https://apps.dur.ac.uk/faculty.handbook/2025/UG/module/COMP2261
+<img width="2474" height="1180" alt="image" src="https://github.com/user-attachments/assets/7f330185-076e-423b-8937-67838a9b190f" />
+<img width="2550" height="1264" alt="image" src="https://github.com/user-attachments/assets/9fce9aac-9b22-4e2e-ac89-8dca06457c37" />
+<img width="2462" height="618" alt="image" src="https://github.com/user-attachments/assets/f36fc087-e662-441a-bf4f-1c16703d0d5f" />
+<img width="1740" height="842" alt="image" src="https://github.com/user-attachments/assets/e94bf69c-bdb8-4d7b-bf86-836a7eab4f3e" />
+<img width="2512" height="946" alt="image" src="https://github.com/user-attachments/assets/bfcd3a97-976e-4032-811f-be43d53bb2de" />
