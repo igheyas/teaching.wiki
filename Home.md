@@ -104,3 +104,5 @@ partner requirements, e.g. employers and accrediting bodies. ](https://github.co
 [Student support and academic regulations (fairness, wellbeing, continuation)](https://github.com/igheyas/teaching/wiki/UoG's-following-policy:-%22C.-Student-support-and-academic-regulations-(fairness,-wellbeing,-continuation)%22)
 
 [Equality, diversity, Inclusion policy](https://github.com/igheyas/teaching/wiki/Equality,-diversity,-inclusion-and-inclusive-policy)
+
+[Give detail information on UoG's following policy "Information security, data protection, and responsible use of learning technologies" and how can I implement it as the module lead]()
