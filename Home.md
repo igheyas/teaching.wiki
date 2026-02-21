@@ -74,4 +74,6 @@ and policies.](https://github.com/igheyas/teaching/wiki/Experienced-in-implement
 [Knowledgeable around key policy issues at institutional, national and 
 sector wide levels. ](https://github.com/igheyas/teaching/wiki/natitiona-sector-policy)
 
-[Moodle]()
+[Can you write as an online Data science Module lead, what quality assurance tools--I have. States the quality assurance policies]()
+
+[Moodle](https://github.com/igheyas/teaching/wiki/Moodle)
