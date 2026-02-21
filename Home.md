@@ -91,3 +91,5 @@ sector wide levels. ](https://github.com/igheyas/teaching/wiki/natitiona-sector-
 [Experience of designing modules in alignment with subject 
 benchmarks, university priority themes and expectations, and external 
 partner requirements, e.g. employers and accrediting bodies. ](https://github.com/igheyas/teaching/wiki/Experience-of-designing-modules-in-alignment-with-subject--benchmarks,-university-priority-themes-and-expectations,-and-external--partner-requirements,-e.g.-employers-and-accrediting-bodies.)
+
+[Practical Module Design](https://github.com/igheyas/teaching/wiki/Module-Design-Practical-Examples)
