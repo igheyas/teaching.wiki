@@ -95,3 +95,5 @@ partner requirements, e.g. employers and accrediting bodies. ](https://github.co
 [Practical Module Design](https://github.com/igheyas/teaching/wiki/Module-Design-Practical-Examples)
 
 [Aligning Learning Outcome, Delivery Mode and Assessment](https://github.com/igheyas/teaching/wiki/Aligning-Learning-Outcome,-Delivery-Mode-and-Assessment)
+
+[Assessment & Feedback Policy](https://github.com/igheyas/teaching/wiki/Assessment-&-Feedback-Policy)
