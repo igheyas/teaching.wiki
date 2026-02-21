@@ -85,3 +85,5 @@ sector wide levels. ](https://github.com/igheyas/teaching/wiki/natitiona-sector-
 [Experience creating and managing courses through Moodle or other Virtual Learning Environment.](https://github.com/igheyas/teaching/wiki/Experience-creating-and-managing-courses-through-Moodle-or-other-Virtual-Learning-Environment.)
 
 [Liver interactive lecture Session](https://github.com/igheyas/teaching/wiki/Liver-interactive-lecture-Session)
+
+[UoG Mission, Values and latest news stories]()
