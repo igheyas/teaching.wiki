@@ -87,3 +87,7 @@ sector wide levels. ](https://github.com/igheyas/teaching/wiki/natitiona-sector-
 [Liver interactive lecture Session](https://github.com/igheyas/teaching/wiki/Liver-interactive-lecture-Session)
 
 [UoG Mission, Values and latest news stories](https://github.com/igheyas/teaching/wiki/UoG-Mission,-Values-and-latest-news-stories)
+
+[Experience of designing modules in alignment with subject 
+benchmarks, university priority themes and expectations, and external 
+partner requirements, e.g. employers and accrediting bodies. ]()
