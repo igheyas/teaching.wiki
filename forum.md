@@ -20,3 +20,61 @@ If you are appointed to the University of X, you will be using Moodle as your pr
 <img width="1464" height="424" alt="image" src="https://github.com/user-attachments/assets/3395ee3a-0c03-4aee-8d9b-407a0fa07b80" />
 <img width="1530" height="912" alt="image" src="https://github.com/user-attachments/assets/ef323ebb-de33-4acf-8882-eda97ba4de8a" />
 <img width="1572" height="708" alt="image" src="https://github.com/user-attachments/assets/b0ed36e4-fb35-41eb-8cf3-ac117380b4f3" />
+
+
+Source: 
+<img width="1094" height="590" alt="image" src="https://github.com/user-attachments/assets/30782776-11ea-42ec-8993-a2aa2a6dba45" />
+
+<img width="1968" height="1128" alt="image" src="https://github.com/user-attachments/assets/17f672c5-dc09-4096-9c3f-542d629887e4" />
+
+<img width="1896" height="1046" alt="image" src="https://github.com/user-attachments/assets/1e1af45f-cef4-4c21-90a6-49b79a730ff2" />
+
+#Moodle offers several different type of discussion forum.
+
+<img width="1902" height="990" alt="image" src="https://github.com/user-attachments/assets/a71ec2dd-7841-43a3-908e-451d2dd2ebbb" />
+
+<img width="1948" height="1284" alt="image" src="https://github.com/user-attachments/assets/110334c0-db55-4116-a1d1-6c0abc2cca50" />
+<img width="1398" height="950" alt="image" src="https://github.com/user-attachments/assets/acd66900-6445-4bc2-8c5a-aea6d1a8ac32" />
+<img width="1630" height="1078" alt="image" src="https://github.com/user-attachments/assets/8cdc2314-d3d6-4b05-ae7d-078a95574609" />
+<img width="1090" height="976" alt="image" src="https://github.com/user-attachments/assets/8b251d7f-20df-4ab1-beb3-fef42984a68f" />
+<img width="1266" height="1010" alt="image" src="https://github.com/user-attachments/assets/e7ebe205-4791-48a0-bd41-a46af66d6d0b" />
+<img width="1562" height="1106" alt="image" src="https://github.com/user-attachments/assets/6c6b5db8-1466-4a83-9277-21574f667157" />
+<img width="1388" height="1058" alt="image" src="https://github.com/user-attachments/assets/b909be86-9b22-47a6-b2a6-1aad210d6eb2" />
+<img width="1620" height="958" alt="image" src="https://github.com/user-attachments/assets/0edc5fbb-6a57-43d6-bf17-2ad59468777e" />
+<img width="1774" height="878" alt="image" src="https://github.com/user-attachments/assets/b2727b33-0aea-4384-ad44-584ba5d29195" />
+We only need to give name and description of the forum:
+<img width="1526" height="972" alt="image" src="https://github.com/user-attachments/assets/424fb888-ddc4-4c95-a626-020a952d69ea" />
+<img width="1942" height="1092" alt="image" src="https://github.com/user-attachments/assets/85cf3d79-0bd4-4a4b-a840-5ef69d37b405" />
+<img width="1792" height="1074" alt="image" src="https://github.com/user-attachments/assets/481cf55b-6247-4541-9a86-83030fd30a92" />
+<img width="1840" height="974" alt="image" src="https://github.com/user-attachments/assets/30022f7e-a1d9-4a2b-afd4-f82435b72a0b" />
+<img width="1638" height="1060" alt="image" src="https://github.com/user-attachments/assets/a6e52f55-368b-420d-925e-912044ff4dcb" />
+<img width="1576" height="918" alt="image" src="https://github.com/user-attachments/assets/eabc8721-9dde-45ac-8029-f11d7576b6a8" />
+
+<img width="1874" height="1110" alt="image" src="https://github.com/user-attachments/assets/2895b3c7-c1ab-4e9d-8ef1-b100b40cbee7" />
+<img width="1700" height="1144" alt="image" src="https://github.com/user-attachments/assets/8f83c0d9-329f-40f6-b09c-b23491dd3970" />
+<img width="1870" height="1030" alt="image" src="https://github.com/user-attachments/assets/41fbe843-a3b3-4d6c-a1e7-3162d2d13deb" />
+
+There are some other important settings. In 'Availability, you can specify forum start and closing date:
+<img width="1528" height="1072" alt="image" src="https://github.com/user-attachments/assets/816b7d18-ccd1-473c-a6c5-40981f35dcf6" />
+<img width="1654" height="1090" alt="image" src="https://github.com/user-attachments/assets/e8adef60-0d6f-49db-b48e-d133b5074663" />
+<img width="1898" height="1222" alt="image" src="https://github.com/user-attachments/assets/2a0e0e39-f2e1-4d53-b962-9e597bfd3074" />
+<img width="1720" height="1088" alt="image" src="https://github.com/user-attachments/assets/b6a5a922-cabf-4b77-9e75-30fecb83ddb3" />
+<img width="1720" height="1100" alt="image" src="https://github.com/user-attachments/assets/98413c0c-39f6-4f02-8b56-62af1e03f909" />
+<img width="1914" height="1232" alt="image" src="https://github.com/user-attachments/assets/9c168f3f-5464-4e0f-8efe-f16a033698d3" />
+<img width="1800" height="1052" alt="image" src="https://github.com/user-attachments/assets/6a994fa6-ab76-45f7-a921-9d4bc85ee6b4" />
+<img width="1892" height="1182" alt="image" src="https://github.com/user-attachments/assets/b9bec5ed-f155-4b71-a909-9ada1b895e7a" />
+<img width="1586" height="1076" alt="image" src="https://github.com/user-attachments/assets/1a4aa09d-f59b-4501-a4bf-0886f848747b" />
+<img width="1604" height="1084" alt="image" src="https://github.com/user-attachments/assets/2c478933-c3be-49db-96cd-9a2971e91b78" />
+<img width="1682" height="1028" alt="image" src="https://github.com/user-attachments/assets/61494c1e-d77d-4b5f-934f-95b6c4d43651" />
+<img width="1948" height="1080" alt="image" src="https://github.com/user-attachments/assets/be15b65b-698f-4b32-a53d-000a13566390" />
+<img width="1884" height="1148" alt="image" src="https://github.com/user-attachments/assets/f4e7d850-1a26-4a02-b85c-867098036edd" />
+<img width="1724" height="1070" alt="image" src="https://github.com/user-attachments/assets/ca5ac0f3-7e77-46a3-987b-882ba9d80c36" />
+<img width="1786" height="1066" alt="image" src="https://github.com/user-attachments/assets/ff720d4a-f5df-439d-bee5-3bfe1bfce0e7" />
+<img width="1886" height="1080" alt="image" src="https://github.com/user-attachments/assets/71f671df-a7d6-4a16-bafa-f06e7d0fb056" />
+<img width="1768" height="1030" alt="image" src="https://github.com/user-attachments/assets/316979b4-a67b-4c31-b987-85848f999522" />
+<img width="1754" height="1038" alt="image" src="https://github.com/user-attachments/assets/e348eb81-238c-4cb9-916e-dc15911aef4f" />
+<img width="1844" height="1076" alt="image" src="https://github.com/user-attachments/assets/6c4454de-2b79-43df-908c-c99fffaa82ab" />
+<img width="1674" height="1060" alt="image" src="https://github.com/user-attachments/assets/3073ded5-e2fe-425d-8bb2-afb3301627dd" />
+<img width="1662" height="974" alt="image" src="https://github.com/user-attachments/assets/b26caf83-03c7-49e3-8cca-945600dc2461" />
+<img width="1864" height="964" alt="image" src="https://github.com/user-attachments/assets/a597be5a-d70a-4b8e-a6d6-d60c1e54ccf2" />
+
