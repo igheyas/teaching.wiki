@@ -100,7 +100,7 @@ partner requirements, e.g. employers and accrediting bodies. ](https://github.co
 
 [Experience: Lead in development of module aligned to the wider programme](https://github.com/igheyas/teaching/wiki/Lead-in-development-of-module-aligned-to-the-wider-programme.)
 
-[Experience:Lead on creating and updating module materials, including the handbook.]() 
+[Experience:Lead on creating and updating module materials, including the handbook.](https://github.com/igheyas/teaching/wiki/Lead-on-creating-and-updating-module-materials,-including-the--handbook) 
 
 [Assessment & Feedback Policy](https://github.com/igheyas/teaching/wiki/Assessment-&-Feedback-Policy)
 [UG's Moderation, Subject Assessment Panels (SAPs) and Progression & Award Boards](https://github.com/igheyas/teaching/wiki/UG's-Moderation,-Subject-Assessment-Panels-(SAPs)-and-Progression-&-Award-Boards-(PABs))
