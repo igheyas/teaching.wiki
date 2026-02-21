@@ -26,3 +26,5 @@
 <img width="1616" height="808" alt="image" src="https://github.com/user-attachments/assets/7a0b1477-fa35-4346-b3cd-6c5f7e4ab474" />
 <img width="1828" height="860" alt="image" src="https://github.com/user-attachments/assets/590bd021-f83f-4292-8453-f93a48c1efbd" />
 <img width="1718" height="412" alt="image" src="https://github.com/user-attachments/assets/44ee0a98-8442-411b-b76f-2f8ff06101b4" />
+
+[some real world examples]()
