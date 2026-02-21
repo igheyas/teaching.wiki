@@ -63,5 +63,4 @@ Welcome to the teaching wiki!
 initiatives which have impacted positively on students. ](https://github.com/igheyas/teaching/wiki/Have-led-module-or-wider-programme-enhancement-projects-and--initiatives-which-have-impacted-positively-on-students.)
 
 [Experienced in implementing education or student success strategies 
-and policies.](Experienced in implementing education or student success strategies 
-and policies)
+and policies.]()
