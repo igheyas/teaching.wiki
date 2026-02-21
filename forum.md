@@ -98,3 +98,11 @@ There are some other important settings. In 'Availability, you can specify forum
 <img width="1612" height="548" alt="image" src="https://github.com/user-attachments/assets/acf5733a-7156-48aa-8435-14e878c6e134" />
 <img width="1674" height="712" alt="image" src="https://github.com/user-attachments/assets/129dd080-84d0-4e0a-994a-62b0204ed25d" />
 <img width="1602" height="794" alt="image" src="https://github.com/user-attachments/assets/a69d01b4-428b-49a5-be01-c4fba315cdde" />
+
+
+<img width="1520" height="840" alt="image" src="https://github.com/user-attachments/assets/434bee3b-cb6d-4916-981f-d129197e1bfd" />
+<img width="1752" height="666" alt="image" src="https://github.com/user-attachments/assets/9150cb7f-1060-4e2f-9d88-0b0a22ee91c3" />
+<img width="1516" height="912" alt="image" src="https://github.com/user-attachments/assets/ca861db1-f526-458c-baf1-11de5201eb2d" />
+<img width="1536" height="286" alt="image" src="https://github.com/user-attachments/assets/4a5b5028-29d2-474d-917c-1efb0697a677" />
+
+
