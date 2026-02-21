@@ -77,3 +77,5 @@ sector wide levels. ](https://github.com/igheyas/teaching/wiki/natitiona-sector-
 [Can you write as an online Data science Module lead, what quality assurance tools--I have. States the quality assurance policies](https://github.com/igheyas/teaching/wiki/Quality-Assurance-Policies-and-Tools)
 
 [Moodle](https://github.com/igheyas/teaching/wiki/Moodle)
+
+[Module Success Metrics](https://github.com/igheyas/teaching/wiki/Module-Success-Metrics)
