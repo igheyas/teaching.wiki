@@ -109,4 +109,4 @@ partner requirements, e.g. employers and accrediting bodies. ](https://github.co
 
 [Equality, diversity, Inclusion policy](https://github.com/igheyas/teaching/wiki/Equality,-diversity,-inclusion-and-inclusive-policy)
 
-[Give detail information on UoG's following policy "Information security, data protection, and responsible use of learning technologies" and how can I implement it as the module lead]()
+[Give detail information on UoG's following policy "Information security, data protection, and responsible use of learning technologies" and how can I implement it as the module lead](https://github.com/igheyas/teaching/wiki/Policy-Information-security,-data-protection,-and-responsible-use-of-learning-technologies)
