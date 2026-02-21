@@ -78,3 +78,23 @@ There are some other important settings. In 'Availability, you can specify forum
 <img width="1662" height="974" alt="image" src="https://github.com/user-attachments/assets/b26caf83-03c7-49e3-8cca-945600dc2461" />
 <img width="1864" height="964" alt="image" src="https://github.com/user-attachments/assets/a597be5a-d70a-4b8e-a6d6-d60c1e54ccf2" />
 
+<img width="1918" height="1040" alt="image" src="https://github.com/user-attachments/assets/5ce7d08f-14a0-4a02-b25b-0bbf57a01e13" />
+
+<img width="1830" height="1040" alt="image" src="https://github.com/user-attachments/assets/68437957-7b73-40cf-a89c-cb0902ea4f94" />
+<img width="1830" height="1094" alt="image" src="https://github.com/user-attachments/assets/e4f47402-a925-4b16-92c1-ff001abc81ce" />
+<img width="1970" height="1076" alt="image" src="https://github.com/user-attachments/assets/24f589bb-600b-43dc-b39d-2ecb64055fd7" />
+<img width="1868" height="1094" alt="image" src="https://github.com/user-attachments/assets/a0f9b535-4c02-4678-890c-f4bb4e7ce0a5" />
+<img width="1914" height="1068" alt="image" src="https://github.com/user-attachments/assets/c2fb8f72-0266-4eff-835f-9cfe6b724101" />
+<img width="1942" height="1102" alt="image" src="https://github.com/user-attachments/assets/7925ae57-32cf-4d8e-a9c3-3d27429f7365" />
+<img width="1906" height="1088" alt="image" src="https://github.com/user-attachments/assets/c14b9780-7746-4dd1-9b21-aa3abb23209b" />
+<img width="1888" height="1056" alt="image" src="https://github.com/user-attachments/assets/7daae608-3c80-4649-87a3-f6254715c688" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/40d01339-a5cb-47f6-a7ec-88c520291c3c" />
+<img width="1836" height="1022" alt="image" src="https://github.com/user-attachments/assets/52ff2514-6557-4587-ba27-d05ee9e4e93c" />
+<img width="1864" height="1030" alt="image" src="https://github.com/user-attachments/assets/c33a181e-cd1b-4479-8979-cf334cdfdfca" />
+<img width="1892" height="972" alt="image" src="https://github.com/user-attachments/assets/34726398-743a-439c-a8f0-0369448fdb8b" />
+<img width="1896" height="914" alt="image" src="https://github.com/user-attachments/assets/12074066-fd51-4597-a5a3-ea64bd688067" />
+<img width="1780" height="960" alt="image" src="https://github.com/user-attachments/assets/bc131586-6074-4c0c-930a-9a1b754ec6b7" />
+<img width="1618" height="708" alt="image" src="https://github.com/user-attachments/assets/51eccd68-01ae-42eb-a4cf-408ca1245c39" />
+<img width="1612" height="548" alt="image" src="https://github.com/user-attachments/assets/acf5733a-7156-48aa-8435-14e878c6e134" />
+<img width="1674" height="712" alt="image" src="https://github.com/user-attachments/assets/129dd080-84d0-4e0a-994a-62b0204ed25d" />
+<img width="1602" height="794" alt="image" src="https://github.com/user-attachments/assets/a69d01b4-428b-49a5-be01-c4fba315cdde" />
