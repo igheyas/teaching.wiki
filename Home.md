@@ -64,4 +64,4 @@ initiatives which have impacted positively on students. ](https://github.com/igh
 
 [Experienced in implementing education or student success strategies 
 and policies.](Experienced in implementing education or student success strategies 
-and policies.)
+and policies)
