@@ -141,7 +141,7 @@ programme coherence and accessibility for students. ](https://github.com/igheyas
 # Module design and currency, pedagogic design and delivery:  (Gem)
 
 [Experience:Liaise with Library Services and other parties regarding necessary 
-learning resources.]()
+learning resources.](https://github.com/igheyas/teaching/wiki/Experience:Liaise-with-Library-Services-and-other-parties-regarding-necessary--learning-resources)
 
 # Student induction, engagement and continuation: (Ch)
 
