@@ -106,6 +106,8 @@ partner requirements, e.g. employers and accrediting bodies. ](https://github.co
 [Experience: Contribute to sharing practice and reviewing the health of the 
 programme and the component modules](https://github.com/igheyas/teaching/wiki/Contribute-to-sharing-practice-and-reviewing-the-health-of-the--programme-and-the-component-modules.)
 
+[Experience: Manage the resources allocated for the delivery of the module. ](https://github.com/igheyas/teaching/wiki/Manage-the-resources-allocated-for-the-delivery-of-the-module.)
+
 [Assessment & Feedback Policy](https://github.com/igheyas/teaching/wiki/Assessment-&-Feedback-Policy)
 [UG's Moderation, Subject Assessment Panels (SAPs) and Progression & Award Boards](https://github.com/igheyas/teaching/wiki/UG's-Moderation,-Subject-Assessment-Panels-(SAPs)-and-Progression-&-Award-Boards-(PABs))
 
