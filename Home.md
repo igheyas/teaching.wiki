@@ -149,6 +149,8 @@ with Faculty and University strategic aims.](https://github.com/igheyas/teaching
 
 # Student induction, engagement and continuation: (CL)
 
+[Experience: Contribute to marketing and recruitment activities.]()
+
 # Quality Assurance and Enhancement:  (CH)
 
 [Experience: Proactively seek student feedback and act on this to inform module developments, closing the feedback loop.](https://github.com/igheyas/teaching/wiki/Proactively-seek-student-feedback-and-act-on-this-to-inform-module-developments,-closing-the-feedback-loop.)
