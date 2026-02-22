@@ -143,7 +143,9 @@ programme coherence and accessibility for students. ](https://github.com/igheyas
 [Experience:Liaise with Library Services and other parties regarding necessary 
 learning resources.](https://github.com/igheyas/teaching/wiki/Experience:Liaise-with-Library-Services-and-other-parties-regarding-necessary--learning-resources)
 
-[Experience:]()
+[Experience:Contribute to programme team activities for maintaining the 
+programme and component module currency, working in alignment 
+with Faculty and University strategic aims.]()
 # Student induction, engagement and continuation: (Ch)
 
 # Quality Assurance and Enhancement:  (CL)
