@@ -170,7 +170,10 @@ Framework). ](https://github.com/igheyas/teaching/wiki/Work-with-the-Programme-L
 
 [Experience:Keep up to date with processes around the academic wellbeing of 
 students including Extenuating Circumstances, Interrupting Studies 
-and Academic Appeals, according to the University’s regulations. ]()
+and Academic Appeals, according to the University’s regulations. ](https://github.com/igheyas/teaching/wiki/Keep-up-to-date-with-processes-around-the-academic-wellbeing-of-students-including-Extenuating-Circumstances,-Interrupting-Studies-and-Academic-Appeals,-according-to-the-University%E2%80%99s-regulations.)
+
+
+[Experience: Liaise with the university’s Academic and Digital Skills, Employability Service and Student Wellbeing teams to embed skills development opportunities into the module; ensure students are signposted to additional development opportunities supporting personalised learning]()
 
 # Quality Assurance and Enhancement:  (CH)
 
