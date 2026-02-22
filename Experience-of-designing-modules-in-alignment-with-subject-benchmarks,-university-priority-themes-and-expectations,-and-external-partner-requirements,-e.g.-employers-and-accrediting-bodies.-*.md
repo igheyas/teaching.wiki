@@ -15,3 +15,8 @@ Lead in development of module aligned to the wider programme.
 <img width="1502" height="1072" alt="image" src="https://github.com/user-attachments/assets/17154034-60b1-4770-a246-658b7bddfd60" />
 <img width="1618" height="652" alt="image" src="https://github.com/user-attachments/assets/28b992d6-26c9-40a7-a9d1-e4be1d6d3603" />
 <img width="1644" height="1066" alt="image" src="https://github.com/user-attachments/assets/e27dc862-b64f-4d5b-a83b-145df6ebff69" />
+
+
+# Glossary
+<img width="1506" height="450" alt="image" src="https://github.com/user-attachments/assets/224c4b98-ec76-4a93-aa2c-51e3d8bf2d72" />
+
