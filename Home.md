@@ -156,4 +156,10 @@ with Faculty and University strategic aims.](https://github.com/igheyas/teaching
 [Experience: Take a continuous enhancement approach to module delivery, 
 embedding effective inclusive practices, and responding to 
 performance indicators including student evaluations, pass rates and 
-attainment.]()
+attainment.](https://github.com/igheyas/teaching/wiki/%5BExperience:-Take-a-continuous-enhancement-approach-to-module-delivery,--embedding-effective-inclusive-practices,-and-responding-to--performance-indicators-including-student-evaluations,-pass-rates-and--attainment)
+
+[Experience: Working in alignment with School, Faculty and University Plans,  
+contribute to programme team activities which monitor and respond 
+to key metrics including: the BAME Awarding Gap, National Student 
+Survey, Postgraduate Taught Experience Survey (PTES), continuation 
+and graduate outcomes.]()
