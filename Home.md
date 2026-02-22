@@ -149,12 +149,17 @@ with Faculty and University strategic aims.](https://github.com/igheyas/teaching
 
 [Experience:Contribute to a programme-wide approach to assessment and 
 feedback, in line with the University’s Assessment and Feedback 
-Policy.]()
+Policy.](https://github.com/igheyas/teaching/wiki/Contribute-to-a-programme%E2%80%90wide-approach-to-assessment-and--feedback,-in-line-with-the-University%E2%80%99s-Assessment-and-Feedback--Policy)
+
+[Experience: Work with the Programme Lead to respond to feedback from External 
+Examiners and relevant Professional and Statutory Regulatory Bodies, 
+contributing to any necessary changes.]()
 
 # Student induction, engagement and continuation: (CL)
 
 [Experience: Contribute to marketing and recruitment activities.](https://github.com/igheyas/teaching/wiki/Contribute-to-marketing-and-recruitment-activities.)
 
+[Experience : Ensure students have current information about the organisation, content, assessment and delivery of the module.]()
 # Quality Assurance and Enhancement:  (CH)
 
 [Experience: Proactively seek student feedback and act on this to inform module developments, closing the feedback loop.](https://github.com/igheyas/teaching/wiki/Proactively-seek-student-feedback-and-act-on-this-to-inform-module-developments,-closing-the-feedback-loop.)
