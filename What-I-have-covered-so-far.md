@@ -28,3 +28,5 @@
 [A3: Experience of designing modules in alignment with subject benchmarks, university priority themes and expectations, and external partner requirements, e.g. employers and accrediting bodies. ](https://github.com/igheyas/teaching/wiki/Experience-of-designing-modules-in-alignment-with-subject-benchmarks,-university-priority-themes-and-expectations,-and-external-partner-requirements,-e.g.-employers-and-accrediting-bodies.-*)
 
 [A4: Knowledge of quality assurance and enhancement, as well as academic standards requirements and experience of working to these expectations. ](https://github.com/igheyas/teaching/wiki/Knowledge-of-quality-assurance-and-enhancement,-as-well-as-academic-standards-requirements-and-experience-of-working-to-these-expectations.)
+
+[A5: Evidence of achieving and sustaining excellent teaching practices.* ](https://github.com/igheyas/teaching/wiki/what-is-the-role-of-module-lead-once-module-starts%E2%80%90%E2%80%90what-work-they-need-to-do.-say-step-by-step-in-simple-language)
