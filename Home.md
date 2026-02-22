@@ -134,4 +134,7 @@ module. ](https://github.com/igheyas/teaching/wiki/Promote-and-implement-effecti
 [Experience: Work with the Programme Lead and other Module Leads to ensure 
 programme coherence and accessibility for students. ](https://github.com/igheyas/teaching/wiki/Experience:-Work-with-the-Programme-Lead-and-other-Module-Leads-to-ensure--programme-coherence-and-accessibility-for-students.)
 
+[Experience:Liaise with Library Services and other parties regarding necessary 
+learning resources.]()
+
 [can you explain in detail 4-7 descriptors](https://github.com/igheyas/teaching/wiki/can-you-explain-in-detail-4%E2%80%907-descriptors)
