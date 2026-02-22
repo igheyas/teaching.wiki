@@ -20,3 +20,116 @@ Lead in development of module aligned to the wider programme.
 # Glossary
 <img width="1506" height="450" alt="image" src="https://github.com/user-attachments/assets/224c4b98-ec76-4a93-aa2c-51e3d8bf2d72" />
 
+## Accrediting Bodies
+What Are Accrediting Bodies?
+
+Accrediting bodies (or professional accrediting organisations) are external organisations that:
+
+Evaluate academic programmes
+
+Ensure they meet professional standards
+
+Grant formal recognition (accreditation)
+
+If a programme is accredited, it means:
+
+It meets industry and professional standards required for a specific profession.
+
+Why Accreditation Matters
+
+Accreditation:
+
+Improves employability
+
+Ensures curriculum relevance
+
+Aligns learning outcomes with professional competencies
+
+Sometimes allows graduates to gain professional status faster
+
+Examples (UK Context)
+
+Since you are in data science / computing, examples include:
+
+In Computing / Data Science
+
+BCS (The Chartered Institute for IT)
+
+IET (Institution of Engineering and Technology)
+
+In Engineering
+
+Engineering Council (UK)
+
+In Business
+
+AACSB
+
+CIM
+
+In Health
+
+NMC (Nursing and Midwifery Council)
+
+GMC (General Medical Council)
+
+What They Actually Do
+
+Accrediting bodies typically:
+
+Review programme documentation
+
+Check learning outcomes
+
+Ensure assessment methods are appropriate
+
+Examine curriculum coverage
+
+Interview staff and students
+
+Confirm industry relevance
+
+They may visit the university periodically.
+
+What This Means for a Module Lead
+
+If a programme is accredited:
+
+You must ensure your module:
+
+Aligns with required competencies
+
+Covers mandated technical areas
+
+Includes appropriate assessment types
+
+Demonstrates graduate attributes
+
+For example:
+
+If BCS requires graduates to demonstrate:
+
+Professional ethics
+
+Cyber security principles
+
+Systems design competence
+
+You must explicitly show where your module supports these.
+
+Interview-Level Explanation
+
+If they ask:
+
+“What are accrediting bodies?”
+
+You can say:
+
+Accrediting bodies are professional organisations that evaluate academic programmes to ensure they meet recognised industry and professional standards. Accreditation ensures that graduates possess the competencies required by the profession and enhances employability and professional recognition.
+
+If They Ask How You Align Modules
+
+You could say:
+
+I ensure module learning outcomes map explicitly to subject benchmark statements and any professional body requirements, and I document this alignment clearly within module specifications and assessment design.
+
