@@ -160,7 +160,7 @@ university policy](https://github.com/igheyas/teaching/wiki/Organise-the-prepara
 
 [Experience: Ensure that students receive marks and developmental feedback in line with the University’s Assessment and Feedback Policy.](https://github.com/igheyas/teaching/wiki/Experience:-Ensure-that-students-receive-marks-and-developmental-feedback-in-line-with-the-University%E2%80%99s-Assessment-and-Feedback-Policy.) 
 
-[Experience:Attend relevant internal moderation meetings, Subject Assessment Panels (SAPs), pre-Progression and Award Board meetings (pre-PABs) and Progression and Award Boards (PABs).](Attend relevant internal moderation meetings, Subject Assessment Panels (SAPs), pre-Progression and Award Board meetings (pre-PABs)and Progression and Award Boards (PABs).]()
+[Experience:Attend relevant internal moderation meetings, Subject Assessment Panels (SAPs), pre-Progression and Award Board meetings (pre-PABs) and Progression and Award Boards (PABs).](Attend relevant internal moderation meetings, Subject Assessment Panels (SAPs), pre-Progression and Award Board meetings (pre-PABs)and Progression and Award Boards (PABs).](https://github.com/igheyas/teaching/wiki/Attend-relevant-internal-moderation-meetings,-Subject-Assessment-Panels-(SAPs),-pre%E2%80%90Progression-and-Award-Board-meetings-(pre%E2%80%90PABs)-and-Progression-and-Award-Boards-(PABs).%5D(Attend-relevant-internal-moderation-meetings,-Subject-Assessment-Panels-(SAPs),-pre%E2%80%90Progression-and-Award-Board-meetings-(pre%E2%80%90PABs)and-Progression-and-Award-Boards-(PABs))
 
 # Student induction, engagement and continuation: (CL)
 
