@@ -35,3 +35,7 @@
 [A5: Evidence of achieving and sustaining excellent teaching practices.* ](https://github.com/igheyas/teaching/wiki/what-is-the-role-of-module-lead-once-module-starts%E2%80%90%E2%80%90what-work-they-need-to-do.-say-step-by-step-in-simple-language)
 
 [A6: Give example(s) of where you have been responsible for supporting the needs of diverse staff/workforce/colleagues/student community. * ](https://github.com/igheyas/teaching/wiki/Give-example(s)-of-where-you-have-been-responsible-for-supporting-the-needs-of-diverse-staff-workforce-colleagues-student-community.-*)
+
+# Other Questions 
+## Quality Assurance
+[Quality Assurance Questions](https://github.com/igheyas/teaching/wiki/Quality-Assurance-quesyions)
