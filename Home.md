@@ -143,7 +143,14 @@ programme coherence and accessibility for students. ](https://github.com/igheyas
 [Experience:Liaise with Library Services and other parties regarding necessary 
 learning resources.](https://github.com/igheyas/teaching/wiki/Experience:Liaise-with-Library-Services-and-other-parties-regarding-necessary--learning-resources)
 
+[Experience:]()
 # Student induction, engagement and continuation: (Ch)
 
 # Quality Assurance and Enhancement:  (CL)
 
+[Experience: Proactively seek student feedback and act on this to inform module developments, closing the feedback loop.](https://github.com/igheyas/teaching/wiki/Proactively-seek-student-feedback-and-act-on-this-to-inform-module-developments,-closing-the-feedback-loop.)
+
+[Experience: Take a continuous enhancement approach to module delivery, 
+embedding effective inclusive practices, and responding to 
+performance indicators including student evaluations, pass rates and 
+attainment.]()
