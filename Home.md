@@ -124,4 +124,4 @@ programme and the component modules](https://github.com/igheyas/teaching/wiki/Co
 [Policy: Digital accessibility and online content standards ](https://github.com/igheyas/teaching/wiki/Policy-Digital-accessibility-and-online-content-standards)
 
 [Experience: In partnership with Learning Designers collaborate on overall module 
-design and weekly outline.]()
+design and weekly outline.](https://github.com/igheyas/teaching/wiki/In-partnership-with-Learning-Designers-collaborate-on-overall-module--design-and-weekly-outline.)
