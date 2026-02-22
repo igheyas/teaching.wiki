@@ -1,5 +1,7 @@
 [Terminology](https://github.com/igheyas/teaching/wiki/Terminology)
 
+[Presentation](https://github.com/igheyas/teaching/wiki/Presentation-Related-Questions)
+
 [Where you see yourself in the next 5 years](https://github.com/igheyas/teaching/wiki/where-you-see-yourself-in-the-next-5-years)
 
 
