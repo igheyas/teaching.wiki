@@ -158,7 +158,9 @@ university policy](https://github.com/igheyas/teaching/wiki/Organise-the-prepara
 
 [Experience: Oversee the collection, distribution and marking of assessment materials and ensure that work is moderated in line with University policy.](https://github.com/igheyas/teaching/wiki/Experience:-Oversee-the-collection,-distribution-and-marking-of-assessment-materials-and-ensure-that-work-is-moderated-in-line-with-University-policy.) 
 
-[Experience: Ensure that students receive marks and developmental feedback in line with the University’s Assessment and Feedback Policy.]() 
+[Experience: Ensure that students receive marks and developmental feedback in line with the University’s Assessment and Feedback Policy.](https://github.com/igheyas/teaching/wiki/Experience:-Ensure-that-students-receive-marks-and-developmental-feedback-in-line-with-the-University%E2%80%99s-Assessment-and-Feedback-Policy.) 
+
+[Experience:Attend relevant internal moderation meetings, Subject Assessment Panels (SAPs), pre-Progression and Award Board meetings (pre-PABs) and Progression and Award Boards (PABs).](Attend relevant internal moderation meetings, Subject Assessment Panels (SAPs), pre-Progression and Award Board meetings (pre-PABs)and Progression and Award Boards (PABs).]()
 
 # Student induction, engagement and continuation: (CL)
 
@@ -179,7 +181,7 @@ and Academic Appeals, according to the University’s regulations. ](https://git
 
 [Experience: Liaise with the university’s Academic and Digital Skills, Employability Service and Student Wellbeing teams to embed skills development opportunities into the module; ensure students are signposted to additional development opportunities supporting personalised learning](https://github.com/igheyas/teaching/wiki/Liaise-with-the-university%E2%80%99s-Academic-and-Digital-Skills,-Employability-Service-and-Student-Wellbeing-teams-to-embed-skills-development-opportunities-into-the-module;-ensure-students-are-signposted-to-additional-development-opportunities-supporting-personalised-learning)
 
-[Experience: Monitor student progression and success across the module and ensure Greenwich Inclusion Plans (GIPs) are implemented consistently.](https://github.com/igheyas/teaching/wiki/Experience:-Ensure-that-students-receive-marks-and-developmental-feedback-in-line-with-the-University%E2%80%99s-Assessment-and-Feedback-Policy.)
+[Experience: Monitor student progression and success across the module and ensure Greenwich Inclusion Plans (GIPs) are implemented consistently.]()
 
 
 # Quality Assurance and Enhancement:  (CH)
