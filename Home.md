@@ -183,7 +183,7 @@ and Academic Appeals, according to the University’s regulations. ](https://git
 
 [Experience: Monitor student progression and success across the module and ensure Greenwich Inclusion Plans (GIPs) are implemented consistently.](https://github.com/igheyas/teaching/wiki/Experience:-Monitor-student-progression-and-success-across-the-module-and-ensure-Greenwich-Inclusion-Plans-(GIPs)-are-implemented-consistently)
 
-[Experience: Be proactive in working with student representatives and the wider cohort to inform opportunities and activities to enhance their experience, for example through staff-student committees (student voice) and through collaboration on enhancement projects]()
+[Experience: Be proactive in working with student representatives and the wider cohort to inform opportunities and activities to enhance their experience, for example through staff-student committees (student voice) and through collaboration on enhancement projects](https://github.com/igheyas/teaching/wiki/Experience:-Be-proactive-in-working-with-student-representatives-and-the-wider-cohort-to-inform-opportunities-and-activities-to-enhance-their-experience,-for-example-through-staff%E2%80%90student-committees-(student-voice)-and-through-collaboration-on-enhancement-projects)
 
 # Quality Assurance and Enhancement:  (CH)
 
