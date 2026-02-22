@@ -1,5 +1,5 @@
 Welcome to the teaching wiki!
-[What I have covered so far]()
+[What I have covered so far](https://github.com/igheyas/teaching/wiki/What-I-have-covered-so-far)
 
 
 [Terminology](https://github.com/igheyas/teaching/wiki/Terminology)
