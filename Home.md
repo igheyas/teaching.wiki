@@ -126,5 +126,7 @@ programme and the component modules](https://github.com/igheyas/teaching/wiki/Co
 [Experience: In partnership with Learning Designers collaborate on overall module 
 design and weekly outline.](https://github.com/igheyas/teaching/wiki/In-partnership-with-Learning-Designers-collaborate-on-overall-module--design-and-weekly-outline.)
 
+[Experience:Create module resources and learning activities for weekly structure. }()
+
 [Experience: Promote and implement effective pedagogic practices through the 
 module. ](https://github.com/igheyas/teaching/wiki/Promote-and-implement-effective-pedagogic-practices-through-the--module.)
