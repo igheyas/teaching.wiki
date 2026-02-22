@@ -122,3 +122,6 @@ programme and the component modules](https://github.com/igheyas/teaching/wiki/Co
 [Give detail information on UoG's following policy "Information security, data protection, and responsible use of learning technologies" and how can I implement it as the module lead](https://github.com/igheyas/teaching/wiki/Policy-Information-security,-data-protection,-and-responsible-use-of-learning-technologies)
 
 [Policy: Digital accessibility and online content standards ](https://github.com/igheyas/teaching/wiki/Policy-Digital-accessibility-and-online-content-standards)
+
+[Experience: In partnership with Learning Designers collaborate on overall module 
+design and weekly outline.]()
