@@ -13,6 +13,11 @@ Vision (to 2030)
 
 To be the best modern university in the UK 
 
+The University of Greenwich has an ambitious strategy to 2030 entitled This 
+is Our Time. An important priority within the strategy is to establish an 
+excellent online learning provision, establishing new innovative programmes 
+along with supporting existing provision to develop further.
+
 UoGMission
 
 Strong focus on student experience and impact-driven research
