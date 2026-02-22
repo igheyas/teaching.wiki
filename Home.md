@@ -163,7 +163,11 @@ Policy.](https://github.com/igheyas/teaching/wiki/Contribute-to-a-programme%E2%8
 including alignment with Academic Tutors (Greenwich Tutoring 
 Framework). ](https://github.com/igheyas/teaching/wiki/Work-with-the-Programme-Lead-to-respond-to-feedback-from-External--Examiners-and-relevant-Professional-and-Statutory-Regulatory-Bodies,--contributing-to-any-necessary-changes.)
 
-[Experience: Co-ordinate academic support for students taking the module, including alignment with Academic Tutors (Greenwich Tutoring Framework]()
+[Experience: Co-ordinate academic support for students taking the module, including alignment with Academic Tutors (Greenwich Tutoring Framework](https://github.com/igheyas/teaching/wiki/Co%E2%80%90ordinate-academic-support-for-students-taking-the-module,-including-alignment-with-Academic-Tutors-(Greenwich-Tutoring-Framework)
+
+[Experience:Keep up to date with processes around the academic wellbeing of 
+students including Extenuating Circumstances, Interrupting Studies 
+and Academic Appeals, according to the University’s regulations. ]()
 
 # Quality Assurance and Enhancement:  (CH)
 
@@ -187,4 +191,6 @@ ready to present these at the meeting. ](https://github.com/igheyas/teaching/wik
 [Experience: Work with the Programme Lead to respond to feedback from External 
 Examiners and relevant Professional and Statutory Regulatory Bodies, 
 contributing to any necessary changes.](https://github.com/igheyas/teaching/wiki/Work-with-the-Programme-Lead-to-respond-to-feedback-from-External--Examiners-and-relevant-Professional-and-Statutory-Regulatory-Bodies,--contributing-to-any-necessary-changes.)
+
+[Experience: Contribute to work on the programme and curriculum design, including modifying or revalidating a programme.]()
 
