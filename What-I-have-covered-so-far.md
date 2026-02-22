@@ -26,3 +26,5 @@
 [A2.Delivery and/or leading at undergraduate and/or postgraduate level](https://github.com/igheyas/teaching/wiki/A2_Delivery-and-or-leading-at-undergraduate-and-or-postgraduate-level)
 
 [A3: Experience of designing modules in alignment with subject benchmarks, university priority themes and expectations, and external partner requirements, e.g. employers and accrediting bodies. ](https://github.com/igheyas/teaching/wiki/Experience-of-designing-modules-in-alignment-with-subject-benchmarks,-university-priority-themes-and-expectations,-and-external-partner-requirements,-e.g.-employers-and-accrediting-bodies.-*)
+
+[A4: Knowledge of quality assurance and enhancement, as well as academic standards requirements and experience of working to these expectations. ](https://github.com/igheyas/teaching/wiki/Knowledge-of-quality-assurance-and-enhancement,-as-well-as-academic-standards-requirements-and-experience-of-working-to-these-expectations.)
