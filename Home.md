@@ -1,6 +1,8 @@
 Welcome to the teaching wiki!
 [What I have covered so far](https://github.com/igheyas/teaching/wiki/What-I-have-covered-so-far)
 
+[My Past](https://github.com/igheyas/teaching/wiki/My-Past)
+
 
 [Terminology](https://github.com/igheyas/teaching/wiki/Terminology)
 
