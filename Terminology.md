@@ -141,6 +141,10 @@ Reduce risk of inconsistency
 
 “Calibration is a pre-marking exercise where markers independently grade the same sample script and then compare and align their interpretation of the rubric before full marking begins. It ensures fairness, consistency and protection of academic standards.”
 
+# Cohort
+<img width="1412" height="854" alt="image" src="https://github.com/user-attachments/assets/28f52128-295d-48ad-b374-9084f2920faf" />
+
+
 # [Module Handbook](https://github.com/igheyas/teaching/wiki/Module-Handbook)
 
 
