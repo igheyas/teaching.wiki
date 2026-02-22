@@ -182,4 +182,8 @@ and graduate outcomes.](https://github.com/igheyas/teaching/wiki/Working-in-alig
 
 [Experience: Prepare for the Subject Assessment Panel and Progression and Award 
 Board, ensuring marks have been entered on schedule and being 
-ready to present these at the meeting. ]()
+ready to present these at the meeting. ](https://github.com/igheyas/teaching/wiki/Prepare-for-the-Subject-Assessment-Panel-and-Progression-and-Award-Board,-ensuring-marks-have-been-entered-on-schedule-and-being-ready-to-present-these-at-the-meeting)
+
+[Experience: Work with the Programme Lead to respond to feedback from External 
+Examiners and relevant Professional and Statutory Regulatory Bodies, 
+contributing to any necessary changes.]()
