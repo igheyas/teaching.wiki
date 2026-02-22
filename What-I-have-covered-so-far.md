@@ -2,6 +2,8 @@
 
 [Presentation](https://github.com/igheyas/teaching/wiki/Presentation-Related-Questions)
 
+[Key Info about UoG](https://github.com/igheyas/teaching/wiki/Key-Info-about-Uni)
+
 [Where you see yourself in the next 5 years](https://github.com/igheyas/teaching/wiki/where-you-see-yourself-in-the-next-5-years)
 
 
