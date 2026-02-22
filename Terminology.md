@@ -35,6 +35,112 @@ Adhering to policies on Equality, Diversity, and Inclusion.
 
 Would you like me to explain how you can design your module content and forums specifically to help close the BAME Awarding Gap?
 
+# Calibration
+Calibration is often mentioned together with moderation, but they are not exactly the same.
+
+🔵 What is Calibration (in assessment context)?
+
+Calibration is a pre-marking alignment exercise where markers:
+
+Mark the same sample script independently
+
+Compare their marks
+
+Discuss differences
+
+Align their interpretation of the rubric
+
+It happens before full marking begins.
+
+The purpose is to ensure everyone applies the marking criteria in the same way.
+
+🔵 Why Calibration is Needed
+
+Even with a rubric:
+
+One marker may be stricter.
+
+Another may reward effort more.
+
+One may interpret “critical evaluation” differently.
+
+Calibration ensures:
+
+Fairness
+
+Consistency
+
+Standardisation
+
+Protection of academic standards
+
+🔵 Step-by-step: How Calibration Works
+Step 1 — Select a sample script
+
+Choose:
+
+A borderline script (e.g., near pass/merit)
+
+Or a script with mixed strengths/weaknesses
+
+Step 2 — Mark independently
+
+Each marker:
+
+Marks the script separately
+
+Applies the rubric
+
+Writes feedback
+
+Step 3 — Compare marks
+
+Markers meet (online or in person) and:
+
+Compare overall grade
+
+Compare rubric category scores
+
+Identify where differences occurred
+
+Example:
+
+Marker A: 68%
+
+Marker B: 62%
+
+Step 4 — Discuss interpretation
+
+Discuss:
+
+What counts as “critical evaluation”?
+
+What constitutes distinction-level justification?
+
+Are we over-rewarding descriptive content?
+
+Step 5 — Agree aligned standard
+
+Agree:
+
+What the correct mark range should be
+
+How rubric descriptors should be interpreted
+
+What feedback tone to maintain
+
+Step 6 — Proceed to full marking
+
+Now all markers:
+
+Apply the aligned interpretation
+
+Reduce risk of inconsistency
+<img width="1512" height="606" alt="image" src="https://github.com/user-attachments/assets/d228887e-661d-4e80-8238-d70ee430a0fc" />
+🔵 Interview-Ready Definition (20 seconds)
+
+“Calibration is a pre-marking exercise where markers independently grade the same sample script and then compare and align their interpretation of the rubric before full marking begins. It ensures fairness, consistency and protection of academic standards.”
+
 # PAB (Progression & Award Board)
 
 # Pedagogy
