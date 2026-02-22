@@ -168,4 +168,8 @@ attainment.](https://github.com/igheyas/teaching/wiki/%5BExperience:-Take-a-cont
 contribute to programme team activities which monitor and respond 
 to key metrics including: the BAME Awarding Gap, National Student 
 Survey, Postgraduate Taught Experience Survey (PTES), continuation 
-and graduate outcomes.]()
+and graduate outcomes.](https://github.com/igheyas/teaching/wiki/Working-in-alignment-with-School,-Faculty-and-University-Plans,-contribute-to-programme-team-activities-which-monitor-and-respond-to-key-metrics-including:-the-BAME-Awarding-Gap,-National-Student-Survey,-Postgraduate-Taught-Experience-Survey-(PTES),-continuation-and-graduate-outcomes.)
+
+[Experience: Prepare for the Subject Assessment Panel and Progression and Award 
+Board, ensuring marks have been entered on schedule and being 
+ready to present these at the meeting. ]()
