@@ -6,11 +6,6 @@ Framework for Higher Education Qualifications (FHEQ),
 # Attainment
 <img width="968" height="602" alt="image" src="https://github.com/user-attachments/assets/d84b18b9-17d5-4f38-b333-1fe00c2c758c" />
 
-# Pedagogy
-
-<img width="870" height="572" alt="image" src="https://github.com/user-attachments/assets/0a5fb3a3-a476-4a51-b36c-0627a085611c" />
-
-
 # BAME
 BAME stands for Black, Asian, and Minority Ethnic. It is a term frequently used in the UK to refer to people who do not identify as White.
 
@@ -39,6 +34,19 @@ Implementing Greenwich Inclusion Plans (GIPs) consistently.
 Adhering to policies on Equality, Diversity, and Inclusion.
 
 Would you like me to explain how you can design your module content and forums specifically to help close the BAME Awarding Gap?
+
+# PAB (Progression & Award Board)
+
+# Pedagogy
+
+<img width="870" height="572" alt="image" src="https://github.com/user-attachments/assets/0a5fb3a3-a476-4a51-b36c-0627a085611c" />
+
+# Rubric
+
+<img width="682" height="392" alt="image" src="https://github.com/user-attachments/assets/0e1c529d-b7e5-44cf-a5fc-dfc839bbaf50" />
+
+
+# SAP (Subject Assessment Panel)
 
 
 
