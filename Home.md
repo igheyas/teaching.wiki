@@ -149,7 +149,7 @@ with Faculty and University strategic aims.](https://github.com/igheyas/teaching
 
 # Student induction, engagement and continuation: (CL)
 
-[Experience: Contribute to marketing and recruitment activities.]()
+[Experience: Contribute to marketing and recruitment activities.](https://github.com/igheyas/teaching/wiki/Contribute-to-marketing-and-recruitment-activities.)
 
 # Quality Assurance and Enhancement:  (CH)
 
