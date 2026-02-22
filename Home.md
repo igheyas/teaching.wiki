@@ -3,6 +3,8 @@ Welcome to the teaching wiki!
 
 [My Past](https://github.com/igheyas/teaching/wiki/My-Past)
 
+[experience working within UK higher-education quality assurance frameworks, including assessment moderation, external examiner processes, Subject Assessment Panels, and progression and award procedures.]()
+
 
 [Terminology](https://github.com/igheyas/teaching/wiki/Terminology)
 
