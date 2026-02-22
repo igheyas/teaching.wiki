@@ -202,4 +202,6 @@ contributing to any necessary changes.](https://github.com/igheyas/teaching/wiki
 
 [Experience: Contribute to work on the programme and curriculum design, including modifying or revalidating a programme.](https://github.com/igheyas/teaching/wiki/Contribute-to-work-on-the-programme-and-curriculum-design,-including-modifying-or-revalidating-a-programme.)
 
-[Experience:Contribute to Programme Committees Meetings (PCMs) and other meetings, as appropriate]()
+[Experience:Contribute to Programme Committees Meetings (PCMs) and other meetings, as appropriate](https://github.com/igheyas/teaching/wiki/Contribute-to-Programme-Committees-Meetings-(PCMs)-and-other-meetings,-as-appropriate)
+
+[Experience: Brief students on the purpose and use of module evaluation]()
