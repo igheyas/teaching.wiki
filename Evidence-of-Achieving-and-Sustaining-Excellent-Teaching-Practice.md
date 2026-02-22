@@ -181,3 +181,128 @@ Even Stronger (Senior-Level Framing)
 I approach teaching as a structured system: define learning objectives clearly, align assessment precisely, monitor measurable performance indicators, analyse feedback data, and implement documented enhancement actions annually.
 
 That language signals academic maturity and quality assurance awareness.
+
+
+<img width="1118" height="234" alt="image" src="https://github.com/user-attachments/assets/2901cd08-02d5-452c-a58f-9fb6c63efc9f" />
+
+Excellent — this is a very good clarification question.
+
+When I wrote:
+
+“Broke complex topics into progressive learning units”
+
+I meant:
+
+Structured the material so that each concept builds logically on the previous one.
+
+What “Progressive” Means in Teaching
+
+In this context, progressive means:
+
+Step-by-step
+
+Increasing in complexity gradually
+
+Scaffolding knowledge
+
+Moving from simple → intermediate → advanced
+
+It avoids overwhelming students.
+
+Example: Neural Networks (Progressive Structure)
+
+Instead of jumping straight into:
+
+Backpropagation equations
+
+Partial derivatives
+
+Chain rule
+
+You might structure it like this:
+
+Step 1 – Linear Regression
+
+What is a model?
+
+What is prediction?
+
+What is loss?
+
+Step 2 – Gradient Descent
+
+Derivative as slope
+
+Minimising loss
+
+Step 3 – Non-linearity
+
+Why linear models are limited
+
+Introduce activation functions
+
+Step 4 – Single-Layer Neural Network
+
+Weighted sum
+
+Activation
+
+Output
+
+Step 5 – Backpropagation
+
+Chain rule
+
+Weight updates
+
+Each stage prepares students for the next.
+
+That is progressive learning.
+
+Example: Clustering
+
+Instead of:
+
+“Here is k-means algorithm”
+
+You might:
+
+Explain similarity and distance.
+
+Introduce Euclidean distance.
+
+Show simple 2D example.
+
+Then explain centroid.
+
+Then present full k-means algorithm.
+
+Then discuss limitations.
+
+Why Progressive Structure Is Important
+
+It:
+
+Reduces cognitive overload
+
+Builds confidence
+
+Supports mixed-ability cohorts
+
+Improves retention
+
+Makes mathematically heavy material accessible
+
+Interview-Ready Explanation
+
+If asked:
+
+“What do you mean by progressive learning units?”
+
+You can say:
+
+I mean structuring complex material into logically sequenced stages, where foundational concepts are introduced first and each subsequent topic builds incrementally in complexity. This supports cognitive scaffolding and reduces overload, particularly in mathematically intensive modules.
+
+Even Simpler Version
+
+I mean teaching in steps — ensuring students understand the basics before moving to advanced concepts.
