@@ -308,6 +308,9 @@ It increases the likelihood students can reach them.
 
 “Scaffolding is a pedagogic approach where complex learning is broken into structured stages with temporary support that is gradually reduced as students gain confidence. In data science modules, this might involve worked examples, guided notebooks, formative checkpoints and report templates before expecting independent critical analysis.”
 
+# Script
+
+<img width="1152" height="412" alt="image" src="https://github.com/user-attachments/assets/1f435218-3b53-42b7-a956-5da5d286f2ce" />
 
 
 # Synthesis
