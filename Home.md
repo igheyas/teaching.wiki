@@ -108,6 +108,8 @@ programme and the component modules](https://github.com/igheyas/teaching/wiki/Co
 
 [Experience: Manage the resources allocated for the delivery of the module. ](https://github.com/igheyas/teaching/wiki/Manage-the-resources-allocated-for-the-delivery-of-the-module.)
 
+[Experience:  Provide guidance to new members of staff joining the module team.](https://github.com/igheyas/teaching/wiki/Provide-guidance-to-new-members-of-staff-joining-the-module-team.)
+
 [Assessment & Feedback Policy](https://github.com/igheyas/teaching/wiki/Assessment-&-Feedback-Policy)
 [UG's Moderation, Subject Assessment Panels (SAPs) and Progression & Award Boards](https://github.com/igheyas/teaching/wiki/UG's-Moderation,-Subject-Assessment-Panels-(SAPs)-and-Progression-&-Award-Boards-(PABs))
 
