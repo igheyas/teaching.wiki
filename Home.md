@@ -13,6 +13,8 @@ Welcome to the teaching wiki!
 
 [Key Info about UoG](https://github.com/igheyas/teaching/wiki/Key-Info-about-Uni)
 
+[A2.Delivery and/or leading at undergraduate and/or postgraduate level]()
+
 
 [Terminology](https://github.com/igheyas/teaching/wiki/Terminology)
 
