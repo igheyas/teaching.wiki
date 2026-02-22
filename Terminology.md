@@ -48,6 +48,11 @@ Would you like me to explain how you can design your module content and forums s
 
 # SAP (Subject Assessment Panel)
 
+# Synthesis
+
+<img width="838" height="498" alt="image" src="https://github.com/user-attachments/assets/61f6aaa1-316f-40c3-8d6f-7949fe9789e9" />
+
+
 
 
 
