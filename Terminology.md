@@ -147,6 +147,8 @@ Reduce risk of inconsistency
 
 <img width="870" height="572" alt="image" src="https://github.com/user-attachments/assets/0a5fb3a3-a476-4a51-b36c-0627a085611c" />
 
+#ROC: Receiver Operating Characteristic; AIC=Area y
+
 # Rubric
 
 <img width="682" height="392" alt="image" src="https://github.com/user-attachments/assets/0e1c529d-b7e5-44cf-a5fc-dfc839bbaf50" />
