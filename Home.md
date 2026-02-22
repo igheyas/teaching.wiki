@@ -145,10 +145,11 @@ learning resources.](https://github.com/igheyas/teaching/wiki/Experience:Liaise-
 
 [Experience:Contribute to programme team activities for maintaining the 
 programme and component module currency, working in alignment 
-with Faculty and University strategic aims.]()
-# Student induction, engagement and continuation: (Ch)
+with Faculty and University strategic aims.](https://github.com/igheyas/teaching/wiki/Experience:Contribute-to-programme-team-activities-for-maintaining-the-programme-and-component-module-currency,-working-in-alignment-with-Faculty-and-University-strategic-aims.)
 
-# Quality Assurance and Enhancement:  (CL)
+# Student induction, engagement and continuation: (CL)
+
+# Quality Assurance and Enhancement:  (CH)
 
 [Experience: Proactively seek student feedback and act on this to inform module developments, closing the feedback loop.](https://github.com/igheyas/teaching/wiki/Proactively-seek-student-feedback-and-act-on-this-to-inform-module-developments,-closing-the-feedback-loop.)
 
