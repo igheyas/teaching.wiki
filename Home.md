@@ -159,7 +159,12 @@ contributing to any necessary changes.]()
 
 [Experience: Contribute to marketing and recruitment activities.](https://github.com/igheyas/teaching/wiki/Contribute-to-marketing-and-recruitment-activities.)
 
-[Experience : Ensure students have current information about the organisation, content, assessment and delivery of the module.]()
+[Experience : Ensure students have current information about the organisation, content, assessment and delivery of the module.](https://github.com/igheyas/teaching/wiki/Ensure-students-have-current-information-about-the-organisation,-content,-assessment-and-delivery-of-the-module.)
+
+[Experience: Co-ordinate academic support for students taking the module, 
+including alignment with Academic Tutors (Greenwich Tutoring 
+Framework). ]()
+
 # Quality Assurance and Enhancement:  (CH)
 
 [Experience: Proactively seek student feedback and act on this to inform module developments, closing the feedback loop.](https://github.com/igheyas/teaching/wiki/Proactively-seek-student-feedback-and-act-on-this-to-inform-module-developments,-closing-the-feedback-loop.)
