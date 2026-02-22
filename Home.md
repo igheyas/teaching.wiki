@@ -154,6 +154,7 @@ Policy.](https://github.com/igheyas/teaching/wiki/Contribute-to-a-programme%E2%8
 [Experience:Organise the preparation of assessments, working with the Administration team to ensure this is carried out in line with 
 university policy](https://github.com/igheyas/teaching/wiki/Organise-the-preparation-of-assessments,-working-with-the-Administration-team-to-ensure-this-is-carried-out-in-line-with--university-policy)
 
+[Work with the Programme Lead to agree submission dates and ensure a manageable assessment schedule for students. ]()
 
 # Student induction, engagement and continuation: (CL)
 
