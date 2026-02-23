@@ -153,7 +153,7 @@ Reduce risk of inconsistency
 
 # [Credit](https://github.com/igheyas/teaching/wiki/Credit)
 
-# [Key Performance Indicator]()
+# [Key Performance Indicator](https://github.com/igheyas/teaching/wiki/KPI)
 
 # PAB (Progression & Award Board)
 
