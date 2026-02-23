@@ -14,3 +14,112 @@
 <img width="1702" height="758" alt="image" src="https://github.com/user-attachments/assets/d5c56579-3326-444a-ba14-e086f8804bef" />
 <img width="1920" height="532" alt="image" src="https://github.com/user-attachments/assets/96f735ba-229f-45f5-b166-38695209ddb3" />
 <img width="1710" height="846" alt="image" src="https://github.com/user-attachments/assets/e99ebdca-d558-4d53-b453-710cbd3fa912" />
+
+# MSOR
+What Is MSOR?
+
+MSOR stands for:
+
+Mathematics, Statistics and Operational Research
+
+In UK higher education, MSOR refers to the academic discipline grouping that includes:
+
+Mathematics
+
+Statistics
+
+Operational Research
+
+It is commonly used in:
+
+Subject benchmark statements
+
+Teaching networks
+
+Quality enhancement discussions
+
+Why MSOR Is Important
+
+There is a formal:
+
+QAA Subject Benchmark Statement for Mathematics, Statistics and Operational Research
+
+This document defines:
+
+Expected graduate competencies
+
+Core knowledge areas
+
+Standards for degree programmes
+
+If you teach:
+
+Data Science
+
+AI
+
+Machine Learning
+
+Analytics
+
+Your module may partially align with MSOR benchmarks.
+
+What MSOR Covers
+
+It includes areas such as:
+
+Calculus
+
+Linear algebra
+
+Probability and statistics
+
+Optimisation
+
+Modelling
+
+Algorithmic thinking
+
+Computational methods
+
+Why It Might Appear in a Job Context
+
+If a role says:
+
+“Experience aligning modules with MSOR benchmarks”
+
+It means:
+
+You should design modules that reflect:
+
+Appropriate mathematical rigour
+
+Statistical reasoning
+
+Analytical depth
+
+Problem-solving competence
+
+Interview-Ready Explanation
+
+If asked:
+
+“What is MSOR?”
+
+You can say:
+
+MSOR stands for Mathematics, Statistics and Operational Research. In UK higher education, it refers to the subject grouping covered by the QAA benchmark statement that defines expected standards and competencies for programmes in these disciplines.
+
+Why It Matters for You
+
+Given your background in:
+
+Machine learning
+
+Optimisation
+
+Statistical modelling
+
+Pattern recognition
+
+You sit strongly within the MSOR domain — especially the statistics and operational research aspects.
