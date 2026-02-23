@@ -25,3 +25,140 @@ sector wide levels.
 <img width="1716" height="910" alt="image" src="https://github.com/user-attachments/assets/2f530616-73f5-4470-8e06-7a4a7f47f391" />
 <img width="1714" height="774" alt="image" src="https://github.com/user-attachments/assets/015472b3-ebf9-473e-b21e-6094662b661e" />
 <img width="1698" height="780" alt="image" src="https://github.com/user-attachments/assets/b797b591-67d7-4ae6-b461-76b8e8a3399a" />
+
+##########################
+# Academic Tutor
+<html>
+<body>
+<!--StartFragment--><h1 data-start="75" data-end="103">What Is Academic Tutoring?</h1>
+<p data-start="105" data-end="192">Academic tutoring (sometimes called <strong data-start="141" data-end="162">personal tutoring</strong> or <strong data-start="166" data-end="187">academic advising</strong>) is:</p>
+<blockquote data-start="194" data-end="282">
+<p data-start="196" data-end="282">The structured academic support provided to students outside formal teaching sessions.</p>
+</blockquote>
+<p data-start="284" data-end="325">It is different from delivering lectures.</p>
+<hr data-start="327" data-end="330">
+<h1 data-start="332" data-end="365">What Does an Academic Tutor Do?</h1>
+<p data-start="367" data-end="408">An academic tutor supports students with:</p>
+<h3 data-start="410" data-end="437">🎓 Academic Development</h3>
+<ul data-start="438" data-end="546">
+<li data-start="438" data-end="458">
+<p data-start="440" data-end="458">Study strategies</p>
+</li>
+<li data-start="459" data-end="478">
+<p data-start="461" data-end="478">Time management</p>
+</li>
+<li data-start="479" data-end="502">
+<p data-start="481" data-end="502">Assignment planning</p>
+</li>
+<li data-start="503" data-end="529">
+<p data-start="505" data-end="529">Understanding feedback</p>
+</li>
+<li data-start="530" data-end="546">
+<p data-start="532" data-end="546">Goal setting</p>
+</li>
+</ul>
+<hr data-start="548" data-end="551">
+<h3 data-start="553" data-end="579">📊 Progress Monitoring</h3>
+<ul data-start="580" data-end="664">
+<li data-start="580" data-end="600">
+<p data-start="582" data-end="600">Reviewing grades</p>
+</li>
+<li data-start="601" data-end="631">
+<p data-start="603" data-end="631">Identifying academic risks</p>
+</li>
+<li data-start="632" data-end="664">
+<p data-start="634" data-end="664">Supporting improvement plans</p>
+</li>
+</ul>
+<hr data-start="666" data-end="669">
+<h3 data-start="671" data-end="686">🧭 Guidance</h3>
+<ul data-start="687" data-end="754">
+<li data-start="687" data-end="705">
+<p data-start="689" data-end="705">Module choices</p>
+</li>
+<li data-start="706" data-end="726">
+<p data-start="708" data-end="726">Career direction</p>
+</li>
+<li data-start="727" data-end="754">
+<p data-start="729" data-end="754">Research project advice</p>
+</li>
+</ul>
+<hr data-start="756" data-end="759">
+<h3 data-start="761" data-end="794">🟡 Pastoral Support (Bounded)</h3>
+<ul data-start="795" data-end="899">
+<li data-start="795" data-end="820">
+<p data-start="797" data-end="820">Listening to concerns</p>
+</li>
+<li data-start="821" data-end="872">
+<p data-start="823" data-end="872">Signposting to wellbeing or disability services</p>
+</li>
+<li data-start="873" data-end="899">
+<p data-start="875" data-end="899">Supporting transitions</p>
+</li>
+</ul>
+<p data-start="901" data-end="984">Important:<br>
+You are not a counsellor — you refer to specialist services when needed.</p>
+<hr data-start="986" data-end="989">
+<h1 data-start="991" data-end="1017">How It Works in Practice</h1>
+<p data-start="1019" data-end="1029">Typically:</p>
+<ul data-start="1031" data-end="1203">
+<li data-start="1031" data-end="1081">
+<p data-start="1033" data-end="1081">Each student is assigned a named academic tutor.</p>
+</li>
+<li data-start="1082" data-end="1159">
+<p data-start="1084" data-end="1099">Meetings occur:</p>
+<ul data-start="1102" data-end="1159">
+<li data-start="1102" data-end="1126">
+<p data-start="1104" data-end="1126">At least once per term</p>
+</li>
+<li data-start="1129" data-end="1159">
+<p data-start="1131" data-end="1159">Or more frequently if needed</p>
+</li>
+</ul>
+</li>
+<li data-start="1160" data-end="1203">
+<p data-start="1162" data-end="1203">Notes may be recorded in a secure system.</p>
+</li>
+</ul>
+<hr data-start="1205" data-end="1208">
+<h1 data-start="1210" data-end="1248">Academic Tutoring vs Module Teaching</h1>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Module Teaching | Academic Tutoring
+-- | --
+Subject-specific | Student-specific
+Whole cohort | Individual or small group
+Assessment-focused | Development-focused
+Curriculum delivery | Academic progress & wellbeing support
+
+</div></div>
+<hr data-start="1524" data-end="1527">
+<h1 data-start="1529" data-end="1545">Why It Matters</h1>
+<p data-start="1547" data-end="1565">Academic tutoring:</p>
+<ul data-start="1567" data-end="1686">
+<li data-start="1567" data-end="1587">
+<p data-start="1569" data-end="1587">Improves retention</p>
+</li>
+<li data-start="1588" data-end="1610">
+<p data-start="1590" data-end="1610">Improves progression</p>
+</li>
+<li data-start="1611" data-end="1639">
+<p data-start="1613" data-end="1639">Supports student wellbeing</p>
+</li>
+<li data-start="1640" data-end="1686">
+<p data-start="1642" data-end="1686">Influences NSS/PTES under “Academic Support”</p>
+</li>
+</ul>
+<hr data-start="1688" data-end="1691">
+<h1 data-start="1693" data-end="1722">Interview-Ready Explanation</h1>
+<p data-start="1724" data-end="1733">If asked:</p>
+<p data-start="1735" data-end="1763">“What is academic tutoring?”</p>
+<p data-start="1765" data-end="1777">You can say:</p>
+<blockquote data-start="1779" data-end="2033">
+<p data-start="1781" data-end="2033">Academic tutoring refers to structured, ongoing academic support provided to individual students to monitor progress, support skill development, and provide guidance on academic and professional goals, alongside appropriate signposting where necessary.</p>
+</blockquote>
+<hr data-start="2035" data-end="2038">
+<h1 data-start="2040" data-end="2067">Slightly Stronger Version</h1>
+<blockquote data-start="2069" data-end="2280">
+<p data-start="2071" data-end="2280">Academic tutoring is a proactive support mechanism that enhances student retention, progression, and wellbeing through regular structured engagement and early identification of academic or personal challenges.</p></blockquote><!--EndFragment-->
+</body>
+</html>
