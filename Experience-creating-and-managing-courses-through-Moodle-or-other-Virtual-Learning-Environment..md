@@ -10,3 +10,69 @@
 <img width="1132" height="588" alt="image" src="https://github.com/user-attachments/assets/0acd49d5-27eb-417d-8019-cfef2c1401d2" />
 <img width="1116" height="710" alt="image" src="https://github.com/user-attachments/assets/460b72a2-42bd-4ca9-81f0-7298985dff56" />
 <img width="1680" height="582" alt="image" src="https://github.com/user-attachments/assets/67dd6dc3-4fc0-412a-8ce6-67c363620ece" />
+
+<img width="1066" height="166" alt="image" src="https://github.com/user-attachments/assets/3798445d-8e17-4db3-b902-95ebfa97e124" />
+Yes — in most educational contexts, “discussion board” and “discussion forum” mean the same thing.
+
+They are both:
+
+An online space where students and lecturers post messages and reply to each other in structured threads.
+
+Why Two Terms Exist
+
+The difference is mainly terminology, not function.
+
+Discussion forum → more common term in Learning Management Systems (e.g., Moodle calls it a Forum).
+
+Discussion board → more general or informal term.
+
+Message board → older term, same idea.
+
+Functionally, they are identical in most universities.
+
+In Practice (UK HE Context)
+In Moodle
+
+It is officially called:
+
+Forum
+
+But people often say:
+
+“Discussion board”
+
+“Forum discussion”
+
+In MS Teams
+
+It is:
+
+A channel
+
+Posts in a thread
+
+But academically, we may still refer to it as:
+
+An online discussion forum.
+
+Slight Nuance (If You Want to Be Precise)
+
+Sometimes:
+
+“Forum” sounds more academic and structured.
+
+“Discussion board” sounds slightly more informal.
+
+But pedagogically, they serve the same purpose.
+
+Interview-Ready Answer
+
+If asked:
+
+“Are discussion boards and forums the same?”
+
+You can say:
+
+Yes, they refer to the same pedagogical tool — an asynchronous online discussion space where students engage in structured dialogue. The terminology varies by platform, for example Moodle uses the term ‘Forum’.
+
+Your question is absolutely relevant — for an online module lead role, clarity around digital tools is important.
