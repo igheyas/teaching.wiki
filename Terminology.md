@@ -151,7 +151,7 @@ Reduce risk of inconsistency
 
 # [Module Handbook](https://github.com/igheyas/teaching/wiki/Module-Handbook)
 
-# [Credit]()
+# [Credit](https://github.com/igheyas/teaching/wiki/Credit)
 
 
 
